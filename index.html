@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Classic CGPA Calculator</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="page-gradient"></div>
+    <div class="noise-overlay"></div>
+
+    <header class="site-header">
+      <button id="themeToggle" class="nav-pill nav-pill-ghost">
+  🌙 Dark
+</button>
+
+      <div class="logo">
+        <span class="logo-mark">CG</span>
+        <span class="logo-text">Classic GPA Studio</span>
+      </div>
+      <nav class="nav-links">
+        <button class="nav-pill" type="button">Calculator</button>
+        <button class="nav-pill" type="button">How it works</button>
+        <button class="nav-pill nav-pill-ghost" type="button">Stay Motivated</button>
+      </nav>
+    </header>
+
+    <main class="main-layout">
+      <section class="hero">
+        <p class="eyebrow">Precision • Clarity • Progress</p>
+        <h1 class="hero-title">
+          Classic
+          <span>CGPA</span>
+          Calculator
+        </h1>
+        <p class="hero-subtitle">
+          Track your academic journey with a clean, distraction‑free calculator designed for
+          students who care about both numbers and growth.
+        </p>
+
+        <div class="hero-metrics">
+          <div class="metric-card">
+            <p class="metric-label">Your CGPA</p>
+            <p id="cgpaValue" class="metric-value">—</p>
+            <p class="metric-note">Target: <span id="targetCgpa">9.0+</span></p>
+          </div>
+          <div class="metric-card metric-card-secondary">
+            <p class="metric-label">Total Credits</p>
+            <p id="totalCredits" class="metric-value metric-value-small">0</p>
+            <p class="metric-note">Based on the courses you add</p>
+          </div>
+        </div>
+
+        <div class="quote-panel">
+          <p id="quoteText" class="quote-text">
+            Every grade is feedback, not a verdict.
+          </p>
+          <p id="quoteAuthor" class="quote-author">— Classic GPA Studio</p>
+          <button id="newQuoteBtn" class="ghost-button" type="button">
+            New quote
+          </button>
+        </div>
+      </section>
+
+      <section class="calculator-panel">
+        <div class="panel-header">
+          <h2>Enter your courses</h2>
+          <p>Fill in each course with its credit and grade, then let the calculator do the rest.</p>
+        </div>
+
+        <form id="cgpaForm" class="courses-form">
+          <div class="courses-header-row">
+            <span>Course</span>
+            <span>Credits</span>
+            <span>Grade</span>
+            <span></span>
+          </div>
+
+          <div id="coursesContainer" class="courses-rows">
+            <!-- Rows added by JavaScript -->
+          </div>
+
+          <div class="controls-row">
+            <button id="addRowBtn" type="button" class="secondary-button">
+              + Add course
+            </button>
+            <div class="controls-right">
+              <button id="resetBtn" type="button" class="ghost-button">
+                Reset
+              </button>
+              <button id="calculateBtn" type="submit" class="primary-button">
+                Calculate CGPA
+              </button>
+            </div>
+          </div>
+        </form>
+
+        <div class="how-it-works">
+          <h3>How CGPA is calculated</h3>
+          <p>
+            We multiply each course grade point by its credits, sum those values, and divide by the
+            total credits:
+          </p>
+          <p class="formula">
+            CGPA =
+            <span>
+              Σ (Grade Point × Credits)
+              /
+              Σ Credits
+            </span>
+          </p>
+          <p class="grading-note">
+            Grade points typically follow a 10‑point scale (e.g., O = 10, A+ = 9, A = 8, B+ = 7,
+            B = 6, C = 5, F = 0). You can adjust the mapping in code to match your university.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-left">
+        <p class="footer-title">Daily reminder</p>
+        <p class="footer-quote">
+          Your CGPA is a snapshot, not your story. Keep writing better chapters.
+        </p>
+      </div>
+      <div class="footer-right">
+        <p>Built with focus, patience, and a bit of animation.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
